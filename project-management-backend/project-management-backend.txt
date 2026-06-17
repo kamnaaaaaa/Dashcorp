@@ -1,0 +1,27 @@
+project-management-backend
+│
+├── package.json
+│
+├── server.js
+│
+└── src
+    │
+    ├── config
+    │   └── db.js
+    │
+    ├── controllers
+    │   ├── projectController.js
+    │   └── taskController.js
+    │
+    ├── routes
+    │   ├── projectRoutes.js
+    │   └── taskRoutes.js
+    │
+    ├── services
+    │   ├── projectService.js
+    │   └── taskService.js
+    │
+    ├── middleware
+    │   └── errorHandler.js
+    │
+    └── app.js
