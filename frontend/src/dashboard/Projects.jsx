@@ -133,7 +133,7 @@ function Projects({
           <input
             type="number"
             className="manager-input"
-            placeholder="Type or Select Manager ID"
+            placeholder="Manager ID"
             value={newProject.manager_id}
             onFocus={() => setShowDropdown(true)}
             onBlur={() => setTimeout(() => setShowDropdown(false), 200)}

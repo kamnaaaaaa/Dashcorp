@@ -65,7 +65,7 @@ function Tasks() {
         <select value={newTask.priority} onChange={(e) => setNewTask({ ...newTask, priority: e.target.value })}>
           <option value="LOW">Low</option><option value="MEDIUM">Medium</option><option value="HIGH">High</option>
         </select>
-        <input type="number" placeholder="Assigned User ID" value={newTask.assigned_to} onChange={(e) => setNewTask({ ...newTask, assigned_to: e.target.value })} />
+        <input type="number" placeholder="Assign user" value={newTask.assigned_to} onChange={(e) => setNewTask({ ...newTask, assigned_to: e.target.value })} />
         <button className="add-task-btn" onClick={handleCreateTask}>Create Task</button>
       </div>
 
