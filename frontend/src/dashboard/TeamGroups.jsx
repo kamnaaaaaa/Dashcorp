@@ -2,7 +2,7 @@ import { useState, useEffect } from "react";
 import api from "../services/api";
 import "./TeamGroups.css";
 
-// 1. Accept the onBack prop configuration parameter
+
 function TeamGroups({ onBack }) {
   const [groupedTeams, setGroupedTeams] = useState({});
   const [loading, setLoading] = useState(true);

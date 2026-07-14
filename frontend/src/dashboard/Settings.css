@@ -1,4 +1,4 @@
-/* --- Page Layout --- */
+
 .settings-page {
   padding: 40px;
   max-width: 1200px;
@@ -18,7 +18,7 @@
   gap: 30px;
 }
 
-/* --- Components --- */
+
 .settings-card {
   display: flex;
   flex-direction: column;
@@ -86,7 +86,7 @@
   font-size: 16px;
 }
 
-/* --- Dark Mode Overrides --- */
+
 body.dark-mode { background: #0f172a !important; color: #f8fafc !important; }
 body.dark-mode .settings-page h1 { color: #f8fafc !important; }
 body.dark-mode .settings-card { background: #1e293b; }
@@ -112,7 +112,7 @@ body.dark-mode .info-text {
   color: #f1f5f9;
 }
 
-/* --- Responsive --- */
+
 @media (max-width: 768px) {
   .settings-grid { grid-template-columns: 1fr; }
 }
